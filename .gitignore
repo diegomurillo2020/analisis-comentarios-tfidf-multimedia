@@ -1,0 +1,17 @@
+# Credenciales sensibles locales
+.env
+env
+Tarea_Final_Multimedia/.env
+
+# Cache y checkpoints de Jupyter / Python
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Temporales y bloqueos de Word
+_tmp_*
+*.sqlite
+~$*
+**/~$*

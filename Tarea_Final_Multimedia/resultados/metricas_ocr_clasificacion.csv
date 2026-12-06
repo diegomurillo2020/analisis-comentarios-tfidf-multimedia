@@ -1,0 +1,5 @@
+﻿modalidad,tarea,C,Accuracy_prueba,Macro_F1_prueba
+Texto directo,sentimiento,0.3,1.0,1.0
+Texto directo,aspecto,0.3,1.0,1.0
+Imagen + OCR + TF-IDF,sentimiento,0.3,1.0,1.0
+Imagen + OCR + TF-IDF,aspecto,0.3,1.0,1.0

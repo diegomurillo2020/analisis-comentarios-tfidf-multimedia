@@ -1,0 +1,7 @@
+﻿id_imagen,archivo,curso,sentimiento_esperado,aspecto_esperado,texto_original
+EXT-01,EXT_01.png,Python,positivo,ejercicios,Los ejercicios practicos de funciones estuvieron muy claros y ayudaron bastante.
+EXT-02,EXT_02.png,Bases de datos,negativo,plataforma,La plataforma fallo al subir el proyecto final y nadie respondio en soporte.
+EXT-03,EXT_03.png,Estadística,positivo,evaluacion,El examen final evaluo exactamente los temas vistos en clase sin sorpresas.
+EXT-04,EXT_04.png,Excel,negativo,materiales,Los materiales descargables estaban incompletos y faltaron guias de formulas.
+EXT-05,EXT_05.png,Ciberseguridad,negativo,explicaciones,Las explicaciones del instructor fueron confusas en el modulo de redes.
+EXT-06,EXT_06.png,Inglés,neutro,materiales,El curso incluyo lecturas de nivel intermedio y actividades regulares en aula.

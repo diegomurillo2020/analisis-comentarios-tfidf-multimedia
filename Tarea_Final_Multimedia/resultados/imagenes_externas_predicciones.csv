@@ -1,0 +1,7 @@
+﻿id_imagen,archivo,curso,ancho,alto,brillo_medio,confianza_ocr,texto_ocr,sent_esperado,sent_predicho,prob_sent,asp_esperado,asp_predicho,prob_asp,vecino_train
+EXT-01,EXT_01.png,Python,860,320,216.34,0.9905,Los ejercicios practicos de funciones estuvieron muy claros y ayudaron bastante.,positivo,positivo,0.9012,ejercicios,ejercicios,0.816,COM-03066 (0.3054)
+EXT-02,EXT_02.png,Bases de datos,860,320,217.67,0.9877,La plataforma fallo al subir el proyecto final y nadie respondio en soporte.,negativo,negativo,0.5467,plataforma,plataforma,0.9182,COM-00274 (0.1923)
+EXT-03,EXT_03.png,Estadística,860,320,206.45,0.9854,El examen final evaluo exactamente los temas vistos en clase sin sorpresas.,positivo,negativo,0.4696,evaluacion,evaluacion,0.4304,COM-05521 (0.3384)
+EXT-04,EXT_04.png,Excel,860,320,215.22,0.9924,Los materiales descargables estaban incompletos y faltaron guias de formulas.,negativo,negativo,0.8582,materiales,materiales,0.9654,COM-05369 (0.4241)
+EXT-05,EXT_05.png,Ciberseguridad,860,320,217.02,0.9873,Las explicaciones del instructor fueron confusas en el moduloderedes.,negativo,negativo,0.8139,explicaciones,explicaciones,0.9268,COM-05360 (0.5022)
+EXT-06,EXT_06.png,Inglés,860,320,217.3,0.9883,actividades regulares en aula.,neutro,neutro,0.6834,materiales,plataforma,0.6769,COM-02091 (0.2322)
